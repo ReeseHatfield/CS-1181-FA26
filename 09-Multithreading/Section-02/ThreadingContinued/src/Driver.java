@@ -2,8 +2,6 @@ import java.util.ArrayList;
 
 public class Driver {
 
-    
-
     public static void main(String[] args) throws InterruptedException { 
 
 
@@ -24,6 +22,7 @@ public class Driver {
             if(i == numThreads - 1) {
                 curEnd = max;
             }
+
 
 
             AdderThread cur = new AdderThread(i, curStart, curEnd);
