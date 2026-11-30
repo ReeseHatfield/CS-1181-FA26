@@ -28,7 +28,7 @@ public class PerfectSquareThread extends Thread
         }
     }
 
-    public static synchronized void addPerfectSquare(int newPerfectSquare)
+    private static synchronized void addPerfectSquare(int newPerfectSquare)
     {
         perfectSquares.add(newPerfectSquare);
     }
