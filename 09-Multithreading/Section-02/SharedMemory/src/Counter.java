@@ -5,11 +5,12 @@ public class Counter {
         return this.count;
     }
     
-    public void increment(){
+    public synchronized void increment(){
         int curCount = this.count;
 
         int newCount = curCount + 1;
-        System.out.println(count);
+        // System.out.println(count);
         this.count = newCount;
+
     }
 }
