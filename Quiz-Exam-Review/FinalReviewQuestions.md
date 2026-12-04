@@ -14,7 +14,7 @@
             }
         }
     ```
-    - Interfaces cannot have methods with a method body (unless they are default or static)
+    - Methods and class should be abstract
 
 
 1. Which of the following describes an abstract class?
